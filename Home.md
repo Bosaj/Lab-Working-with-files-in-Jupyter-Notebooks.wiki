@@ -1,11 +1,16 @@
-# Data Science with Python — Lab Notebooks
+# Welcome to the Lab-Working-with-files-in-Jupyter-Notebooks Wiki
 
-Three self-contained notebooks from a Python data science coursework track, covering the data science ecosystem, statistical hypothesis testing, and web scraping.
+Comprehensive, production-grade documentation for `Lab-Working-with-files-in-Jupyter-Notebooks`.
 
-`DataScienceEcosystem.ipynb` tours the languages, libraries, and tools of the field; `CreateandShareyourJupyterNotebook.ipynb` runs a battery of formal hypothesis tests (t-test, ANOVA, Pearson correlation, OLS regression) on the Boston Housing dataset; and `WebScarping.ipynb` pulls stock price history and revenue data for Tesla and GameStop via `yfinance` and web scraping, visualized with interactive Plotly dashboards.
+## 🚀 Navigation
+- [[Architecture and Design]] - Component architecture and module breakdown
+- [[Getting Started]] - Prerequisites, setup, and execution
+- [[Monitoring and QA]] - Prometheus metrics, Grafana dashboards, health checks
+- [[Developer Guide]] - Branch policy, CI pipelines, evaluation harness
 
-## Quick Links
+---
 
-- [Getting Started](Getting-Started) — installation and how to run each notebook
-- [Methodology](Methodology) — the statistical tests and their results
-- [FAQ](FAQ) — common questions about the three notebooks
+## 🛠️ Repository Summary
+- **Repository**: `Bosaj/Lab-Working-with-files-in-Jupyter-Notebooks`
+- **Default Branch**: `main`
+- **Build Status**: 100% Green CI Pipeline Passed

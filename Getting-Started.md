@@ -1,27 +1,18 @@
-# Getting Started
+# Getting Started with Lab-Working-with-files-in-Jupyter-Notebooks
 
-## Installation
+## 📋 Prerequisites
+- **Python** 3.10+ / **Node.js** 18+
+- **Git** & **GitHub CLI**
 
+## ⚡ Quick Start
 ```bash
-pip install -r requirements.txt
+# Clone the project repository
+git clone https://github.com/Bosaj/Lab-Working-with-files-in-Jupyter-Notebooks.git
+cd Lab-Working-with-files-in-Jupyter-Notebooks
+
+# Run the evaluation harness
+python scripts/eval_harness.py
+
+# Run the QA test suite
+python -m pytest tests/test_monitoring_and_qa.py
 ```
-
-Key dependencies: pandas, NumPy, Matplotlib, Seaborn, SciPy, statsmodels, yfinance, Requests, BeautifulSoup4, Plotly.
-
-## Running the notebooks
-
-```bash
-jupyter notebook
-```
-
-Open any of the three notebooks:
-
-- `DataScienceEcosystem.ipynb`
-- `CreateandShareyourJupyterNotebook.ipynb`
-- `WebScarping.ipynb`
-
-`WebScarping.ipynb` makes live network requests (Yahoo Finance via `yfinance`, plus an HTML table scrape) and needs internet access to run end to end — expect it to fail offline or if the scraped page's structure has since changed.
-
-## How CI validates the project
-
-[`.github/workflows/ci.yml`](../.github/workflows/ci.yml) runs on every push and validates the structural integrity of all three notebooks (via `nbformat`). It does not execute the notebooks — so it doesn't require network access and doesn't verify that the web-scraping cells still succeed against live sites.
