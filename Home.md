@@ -1,5 +1,7 @@
 # Welcome to the Lab-Working-with-files-in-Jupyter-Notebooks Wiki
 
+**Live showcase:** <https://bosaj.github.io/Lab-Working-with-files-in-Jupyter-Notebooks/> (README and notebooks rendered on GitHub Pages)
+
 Comprehensive, production-grade documentation for `Lab-Working-with-files-in-Jupyter-Notebooks`.
 
 ## 🚀 Navigation
